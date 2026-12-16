@@ -1,41 +1,36 @@
 {
-  "ultima_atualizacao": "2026-12-07T16:46:11.492Z",
+  "ultima_atualizacao": "2026-12-16T13:55:40.045Z",
   "tabela_android_acessorios_diversos": {
     "categorias": [
       {
         "nome": "GALAXY",
         "itens": [
           {
-            "modelo": "Galaxy A07 128GB",
-            "preco": "R$ 1.066,00",
+            "modelo": "Galaxy A07 128/4GB",
+            "preco": "R$ 1.287,00",
             "cores": [
-              "preto e verde"
+              "preto",
+              "roxo"
             ]
           },
           {
-            "modelo": "Galaxy A17 NFC 256/8GB",
-            "preco": "R$ 1.625,00",
+            "modelo": "Galaxy A17 5G NFC 128/4GB",
+            "preco": "R$ 1.404,00",
             "cores": [
-              "azul"
+              "preto",
+              "cinza"
             ]
           },
           {
-            "modelo": "Galaxy A17 5G NFC 256/8GB",
-            "preco": "R$ 1.820,00",
+            "modelo": "Galaxy A37 5G NFC 256/8GB",
+            "preco": "R$ 2.340,00",
             "cores": [
               "preto"
             ]
           },
           {
             "modelo": "Galaxy A57 5G NFC 128/8GB",
-            "preco": "R$ 2.171,00",
-            "cores": [
-              "Cinza"
-            ]
-          },
-          {
-            "modelo": "Galaxy A57 5G NFC 256/8GB",
-            "preco": "R$ 2.847,00",
+            "preco": "R$ 2.145,00",
             "cores": [
               "Cinza"
             ]
@@ -44,30 +39,23 @@
             "modelo": "Galaxy S25 Plus 5G NFC 512/12GB",
             "preco": "R$ 5.070,00",
             "cores": [
-              "azul marinho",
-              "prata"
-            ]
-          },
-          {
-            "modelo": "Galaxy S25 Ultra 5G NFC 256/12GB",
-            "preco": "R$ 6.045,00",
-            "cores": [
-              "cinza",
-              "preto"
-            ]
-          },
-          {
-            "modelo": "Galaxy S25 Ultra 5G NFC 512/12GB",
-            "preco": "R$ 6.825,00",
-            "cores": [
-              "preto"
+              "azul marinho"
             ]
           },
           {
             "modelo": "Galaxy S26 Ultra 5G NFC 256/12GB",
             "preco": "R$ 8.190,00",
             "cores": [
-              "Violeta e Preto"
+              "Preto",
+              "cinza"
+            ]
+          },
+          {
+            "modelo": "Galaxy S26 Ultra 5G NFC 512/12GB",
+            "preco": "R$ 8.840,00",
+            "cores": [
+              "Preto",
+              "prata"
             ]
           }
         ]
@@ -98,31 +86,47 @@
             ]
           },
           {
-            "modelo": "Hotwav A17 Pro Max 128/4GB",
+            "modelo": "Hotwav A17 Pro Max 128/3GB",
             "preco": "R$ 1.053,00",
             "cores": [
-              "bordô e silver"
-            ]
-          },
-          {
-            "modelo": "Hotwav A17 Pro Max 256/4GB",
-            "preco": "R$ 1.105,00",
-            "cores": [
-              "preto"
-            ]
-          },
-          {
-            "modelo": "Hotwav A18 Pro Max 128/4+12GB +",
-            "preco": "R$ 1.313,00",
-            "cores": [
-              "laranja"
+              "bordô",
+              "preto",
+              "silver"
             ]
           },
           {
             "modelo": "Hotwav A18 Pro Max 128/6GB",
-            "preco": "R$ 1.352,00",
+            "preco": "R$ 1.332,50",
             "cores": [
-              "silver"
+              "silver",
+              "azul",
+              "laranja"
+            ]
+          },
+          {
+            "modelo": "Hotwav A18 Pro Max 256/6GB",
+            "preco": "R$ 1.560,00",
+            "cores": [
+              "azul",
+              "cinza"
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "INFINIX",
+        "itens": [
+          {
+            "modelo": "Infinix Smart 20 128/4GB",
+            "preco": "R$ 1.235,00",
+            "cores": []
+          },
+          {
+            "modelo": "Infinix Hot 70 256/4GB",
+            "preco": "R$ 1.670,50",
+            "cores": [
+              "verde",
+              "laranja"
             ]
           }
         ]
@@ -141,8 +145,13 @@
             "modelo": "Mi 17T 5G NFC 512/12GB",
             "preco": "R$ 4.810,00",
             "cores": [
-              "preto"
+              "azul"
             ]
+          },
+          {
+            "modelo": "Mi 17T Pro 5G NFC",
+            "preco": "R$ 6.214,00",
+            "cores": []
           },
           {
             "modelo": "Mi 17 5G NFC 512/12GB",
@@ -164,15 +173,6 @@
         "nome": "MOTO",
         "itens": [
           {
-            "modelo": "Moto G06 128/4GB",
-            "preco": "R$ 1.131,00",
-            "cores": [
-              "Azul",
-              "verde",
-              "laranja"
-            ]
-          },
-          {
             "modelo": "Moto G35 5G 256/4GB",
             "preco": "R$ 1.514,50",
             "cores": [
@@ -193,16 +193,15 @@
             ]
           },
           {
-            "modelo": "Motorola G15 256/4GB",
-            "preco": "R$ 1.313,00",
+            "modelo": "Motorola G17 128/4GB",
+            "preco": "R$ 1.352,00",
             "cores": [
-              "verde",
-              "laranja"
+              "azul"
             ]
           },
           {
-            "modelo": "Motorola G17 128/4GB",
-            "preco": "R$ 1.352,00",
+            "modelo": "Motorola G17 256/4GB",
+            "preco": "R$ 1.566,50",
             "cores": [
               "azul"
             ]
@@ -238,7 +237,7 @@
         "itens": [
           {
             "modelo": "Note 60x 128/4GB",
-            "preco": "R$ 1.131,00",
+            "preco": "R$ 1.144,00",
             "cores": [
               "preto",
               "verde"
@@ -246,33 +245,25 @@
           },
           {
             "modelo": "Note 14s NFC 256/8GB",
-            "preco": "R$ 2.054,00",
+            "preco": "R$ 2.002,00",
             "cores": [
               "azul"
-            ]
-          },
-          {
-            "modelo": "Note 15 Pro NFC 256/8GB",
-            "preco": "R$ 2.340,00",
-            "cores": [
-              "azul",
-              "titanium"
             ]
           },
           {
             "modelo": "Note 15 Pro 5G NFC 256/8GB",
             "preco": "R$ 2.704,00",
             "cores": [
-              "preto",
-              "azul"
+              "preto"
             ]
           },
           {
             "modelo": "Note 15 Pro 5G NFC 512/8GB",
-            "preco": "R$ 2.925,00",
+            "preco": "R$ 3.094,00",
             "cores": [
+              "preto",
               "roxo",
-              "Titanium"
+              "titanium"
             ]
           },
           {
@@ -307,19 +298,27 @@
             ]
           },
           {
+            "modelo": "Note 17 256/6+6GB",
+            "preco": "R$ 1.924,00",
+            "cores": [
+              "roxo",
+              "preto",
+              "azul"
+            ]
+          },
+          {
             "modelo": "Note 17 256/8+8GB",
             "preco": "R$ 2.041,00",
             "cores": [
-              "azul",
-              "verde",
               "roxo"
             ]
           },
           {
-            "modelo": "Note 17 5G NFC 256/8GB",
-            "preco": "R$ 2.255,50",
+            "modelo": "Note 17 5G NFC 128/6GB",
+            "preco": "R$ 2.054,00",
             "cores": [
-              "preto e azul"
+              "preto",
+              "azul"
             ]
           },
           {
@@ -327,7 +326,7 @@
             "preco": "R$ 3.536,00",
             "cores": [
               "cloud blush",
-              "preto"
+              "roxo"
             ]
           }
         ]
@@ -340,8 +339,7 @@
             "preco": "R$ 949,00",
             "cores": [
               "preto",
-              "azul",
-              "Gold"
+              "azul"
             ]
           },
           {
@@ -349,23 +347,33 @@
             "preco": "R$ 1.098,50",
             "cores": [
               "preto",
+              "azul",
+              "Gold"
+            ]
+          },
+          {
+            "modelo": "Poco C81 Pro 128/4GB",
+            "preco": "R$ 1.137,50",
+            "cores": [
+              "verde",
               "gold",
-              "azul"
+              "preto"
             ]
           },
           {
             "modelo": "Poco C81 Pro 256/4GB",
             "preco": "R$ 1.404,00",
             "cores": [
-              "verde",
-              "preto"
+              "verde"
             ]
           },
           {
             "modelo": "Poco C85 NFC 128/6GB",
             "preco": "R$ 1.326,00",
             "cores": [
-              "preto"
+              "preto",
+              "roxo",
+              "verde"
             ]
           },
           {
@@ -373,14 +381,13 @@
             "preco": "R$ 1.625,00",
             "cores": [
               "preto",
-              "verde e roxo"
+              "verde"
             ]
           },
           {
-            "modelo": "Poco C95 Pro 256/8GB",
-            "preco": "R$ 1.885,00",
+            "modelo": "Poco C95 Pro 128/6GB",
+            "preco": "R$ 1.508,00",
             "cores": [
-              "preto",
               "verde"
             ]
           },
@@ -395,7 +402,16 @@
             "modelo": "Poco X8 Pro 5G NFC 512/12GB",
             "preco": "R$ 3.893,50",
             "cores": [
-              "verde"
+              "verde",
+              "amarelo"
+            ]
+          },
+          {
+            "modelo": "Poco X8 Pro 5G NFC 512/12GB",
+            "preco": "R$ 4.004,00",
+            "cores": [
+              "preto",
+              "branco"
             ]
           },
           {
@@ -451,24 +467,24 @@
           },
           {
             "modelo": "Realme Note 70 256/4GB",
-            "preco": "R$ 1.436,50",
+            "preco": "R$ 1.430,00",
+            "cores": [
+              "preto"
+            ]
+          },
+          {
+            "modelo": "Realme Note 70 256/8GB",
+            "preco": "R$ 1.625,00",
             "cores": [
               "preto"
             ]
           },
           {
             "modelo": "Realme Note 80 128/4GB",
-            "preco": "R$ 1.313,00",
+            "preco": "R$ 1.352,00",
             "cores": [
               "preto",
               "azul"
-            ]
-          },
-          {
-            "modelo": "Realme C71 NFC 128/4GB",
-            "preco": "R$ 1.378,00",
-            "cores": [
-              "branco"
             ]
           },
           {
@@ -498,7 +514,7 @@
             "modelo": "Realme C100x NFC 128/4GB",
             "preco": "R$ 1.495,00",
             "cores": [
-              "azul e dourado"
+              "azul"
             ]
           },
           {
@@ -510,14 +526,14 @@
           },
           {
             "modelo": "Realme C85 NFC 256/8GB",
-            "preco": "R$ 1.976,00",
+            "preco": "R$ 2.015,00",
             "cores": [
               "preto e azul"
             ]
           },
           {
             "modelo": "Realme C85 NFC 5G 256/8GB",
-            "preco": "R$ 2.288,00",
+            "preco": "R$ 2.275,00",
             "cores": [
               "verde e roxo"
             ]
@@ -535,6 +551,13 @@
             "cores": [
               "cinza"
             ]
+          },
+          {
+            "modelo": "Realme P4 Power 5G NFC 512/12GB",
+            "preco": "R$ 3.965,00",
+            "cores": [
+              "Silver"
+            ]
           }
         ]
       },
@@ -546,7 +569,7 @@
             "preco": "R$ 1.144,00",
             "cores": [
               "preto",
-              "azul e dourado"
+              "verde e dourado"
             ]
           },
           {
@@ -564,11 +587,10 @@
             ]
           },
           {
-            "modelo": "Redmi 15C 128/4+4GB",
-            "preco": "R$ 1.163,50",
+            "modelo": "Redmi 15C NFC 128/4+4GB",
+            "preco": "R$ 1.287,00",
             "cores": [
-              "preto",
-              "azul"
+              "laranja"
             ]
           },
           {
@@ -581,10 +603,30 @@
           },
           {
             "modelo": "Redmi 15 256/8GB",
-            "preco": "R$ 1.852,50",
+            "preco": "R$ 1.781,00",
             "cores": [
               "roxo",
               "preto"
+            ]
+          },
+          {
+            "modelo": "Redmi 17 128/4GB",
+            "preco": "R$ 1.391,00",
+            "cores": [
+              "preto",
+              "azul",
+              "verde",
+              "roxo"
+            ]
+          },
+          {
+            "modelo": "Redmi Note 17 Pro 5G NFC 128/6GB",
+            "preco": "R$ 2.444,00",
+            "cores": [
+              "preto",
+              "azul",
+              "laranja",
+              "roxo"
             ]
           }
         ]
@@ -634,10 +676,15 @@
         "itens": [
           {
             "modelo": "iPhone 15 128GB",
+            "preco": "R$ 4.800,00",
+            "cores": [
+              "Black"
+            ]
+          },
+          {
+            "modelo": "iPhone 15 128GB",
             "preco": "R$ 4.890,00",
             "cores": [
-              "Black",
-              "pink",
               "blue"
             ]
           },
@@ -645,7 +692,6 @@
             "modelo": "iPhone 16 128GB",
             "preco": "R$ 5.680,00",
             "cores": [
-              "Blue",
               "Ocean"
             ]
           },
@@ -655,20 +701,19 @@
             "cores": [
               "Lavanda",
               "Blue",
-              "Sage",
-              "White e Black"
+              "Sage"
             ]
           },
           {
             "modelo": "iPhone 17 Pro 256GB",
-            "preco": "R$ 8.510,00",
+            "preco": "R$ 8.300,00",
             "cores": [
-              "Blue"
+              "Orange"
             ]
           },
           {
             "modelo": "iPhone 17 Pro Max 256GB",
-            "preco": "R$ 8.715,00",
+            "preco": "R$ 8.600,00",
             "cores": [
               "Orange"
             ]
@@ -678,13 +723,6 @@
             "preco": "R$ 8.870,00",
             "cores": [
               "Blue"
-            ]
-          },
-          {
-            "modelo": "iPhone 17 Pro Max 256GB",
-            "preco": "R$ 8.950,00",
-            "cores": [
-              "Silver"
             ]
           },
           {
@@ -705,7 +743,7 @@
             "modelo": "iPhone 18 Pro 256GB",
             "preco": "R$ 9.390,00",
             "cores": [
-              "Glacier e Burgundy"
+              "Glacier"
             ]
           },
           {
@@ -717,41 +755,42 @@
           },
           {
             "modelo": "iPhone 18 Pro Max 256GB",
-            "preco": "R$ 9.800,00",
+            "preco": "R$ 9.500,00",
             "cores": [
-              "Silver"
+              "Black"
             ]
           },
           {
             "modelo": "iPhone 18 Pro Max 256GB",
-            "preco": "R$ 9.900,00",
+            "preco": "R$ 9.800,00",
             "cores": [
+              "Bordô",
+              "Silver",
               "Glacier"
             ]
           },
           {
-            "modelo": "iPhone 18 Pro Max 256GB",
-            "preco": "R$ 10.000,00",
-            "cores": [
-              "Burgundy"
-            ]
-          },
-          {
             "modelo": "iPhone 18 Pro Max 512GB",
-            "preco": "R$ 11.875,00",
+            "preco": "R$ 11.500,00",
             "cores": [
-              "Silver  e Glacier"
+              "Glacier",
+              "Silver"
             ]
           },
           {
             "modelo": "iPhone Duo 256GB",
-            "preco": "R$ 16.325,00",
-            "cores": []
+            "preco": "R$ 15.600,00",
+            "cores": [
+              "Black"
+            ]
           },
           {
             "modelo": "iPhone Duo 512GB",
             "preco": "R$ 17.150,00",
-            "cores": []
+            "cores": [
+              "Black",
+              "white"
+            ]
           }
         ]
       }
